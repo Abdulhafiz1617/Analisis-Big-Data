@@ -1,6 +1,6 @@
 streamlit
 pandas
-numpy
+numpy<2.6
 plotly
 tensorflow==2.21.0
 scikit-learn
