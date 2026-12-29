@@ -1,7 +1,6 @@
-
 streamlit
 pandas
 numpy
 plotly
-tensorflow-cpu
+tensorflow==2.21.0
 scikit-learn
